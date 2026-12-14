@@ -19,7 +19,7 @@
     "e2e:voices": "node e2e/voices-system.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource-variable/inter": "^5.3.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
